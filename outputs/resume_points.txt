@@ -1,7 +1,0 @@
-E-Commerce Data Analysis Project
-
-• Cleaned and processed large-scale e-commerce datasets using Python and Pandas
-• Performed exploratory data analysis to identify sales trends and customer behavior
-• Visualized insights using Matplotlib to support business decision-making
-• Documented actionable insights related to payments, orders, and delivery performance
-

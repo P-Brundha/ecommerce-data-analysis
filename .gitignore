@@ -1,9 +1,15 @@
-# Ignore datasets
-data/raw/
-data/cleaned/
+# Ignore all datasets
+data/
 
-# Ignore outputs images (optional)
-outputs/*.png
+# Ignore outputs folder (all files)
+outputs/
 
-# Ignore Power BI cache
+# Ignore database files
+*.db
+
+# Ignore Power BI temp/cache
 *.pbix~
+
+# Ignore system files
+.DS_Store
+Thumbs.db

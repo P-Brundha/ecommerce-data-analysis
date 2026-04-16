@@ -1,7 +1,0 @@
-Key Performance Indicators (KPIs):
-
-• Total Orders
-• Monthly Order Growth
-• Most Used Payment Method
-• Average Delivery Time
-• Order Fulfillment Success Rate
