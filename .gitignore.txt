@@ -1,0 +1,9 @@
+# Ignore datasets
+data/raw/
+data/cleaned/
+
+# Ignore outputs images (optional)
+outputs/*.png
+
+# Ignore Power BI cache
+*.pbix~

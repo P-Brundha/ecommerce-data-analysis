@@ -1,0 +1,7 @@
+Business Questions Answered:
+
+1. When does the business receive the highest number of orders?
+2. Which payment methods are preferred by customers?
+3. How long does delivery usually take?
+4. Are there delivery delays that affect customer satisfaction?
+5. Does the business show seasonal sales patterns?
